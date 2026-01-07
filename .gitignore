@@ -49,6 +49,3 @@ Thumbs.db
 # Environment variables
 .env
 .env.local
-
-# System events log (optional - uncomment if you don't want to track it)
-# system_events.log
